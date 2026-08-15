@@ -1,0 +1,897 @@
+*{
+ font-family: Arial, Helvetica, sans-serif;   
+ margin: 0;
+      padding: 0;
+}
+.header{
+    background-color: #0f1111;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    height: 40px;
+    width: 100px;
+    background-image: url("https://www.pngmart.com/files/23/Amazon-Logo-White-PNG-Image.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-top: 14px;
+    margin-left: 20px;
+}
+.box2{
+    height: 35px;
+    width: 150px;
+    color: white;
+    font-size: x-small;
+}
+.image{
+    width: 20px;
+    height: 20px;
+}
+.box3{
+    height: 50px;
+    width: 500px;
+    display: flex;
+    align-items: center;
+}
+.All{
+    height: 32px;
+    width: 50px;
+    background-color: rgb(224,224,224);
+    border: none;
+    border-top-left-radius:5px;
+    border-bottom-left-radius:5px;
+}
+.input{
+    height: 29px;
+    width: 400px;
+    background-color: white;
+    border: none;
+}
+.Search{
+    background-image: url("https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-5.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color:rgb(244, 187, 68);
+    height: 32px;
+    width: 45px;
+    border: none;
+    border-bottom-right-radius:5px;
+    border-top-right-radius:5px;
+}
+
+.box4{
+    display: flex;
+    align-items: center;
+    height: 20px;
+    width: 65px;
+    background-image: url("https://www.countryflags.com/wp-content/uploads/united-states-of-america-flag-png-xl.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    color: white;
+    margin-top: 15px;
+}
+.p1{
+margin-left: 40px;
+}
+
+.box5{
+     height: 30px;
+     width: 120px;
+     color: white;
+     font-size: x-small;
+}
+.box6{
+     height: 28px;
+     width: 70px;
+     color: white;
+     font-size: x-small;
+     /* margin-top: 27px; */
+     /* border: 2px solid white; */
+}
+
+.p2{
+    color: grey;
+}
+
+.p3{
+    font-weight:bolder;
+    color: white;
+    
+}
+.box7{
+    background-image: url("https://pngimg.com/d/shopping_cart_PNG4.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 35px;
+    width: 80px;
+    color: white;
+    /* border: 2px solid white; */
+    margin-right: 10px;
+}
+
+
+.Navbar{
+    background-color: rgb(49, 49, 70);
+    height: 39px;
+    width: 100%;
+}
+.listbox{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    font-size: small;
+    padding: 0;
+    margin: 0;
+}
+
+li{
+    color: white;
+    margin-top: 13px;
+    font-weight: bold;
+}
+
+.my-image{
+    width: 37px;
+    height: 37px;
+    margin: 0;
+}
+
+.Hero{
+    width: 100%;
+    height:300px;
+    background-image: url("https://m.media-amazon.com/images/I/712scL4zpZL._SX3000_.jpg");
+    background-size: cover;
+}
+.Hero2{
+    background-color: rgba(128, 128, 128, 0.24);
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+.Hero2a{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.aa{
+    background-image: url("https://pyxis.nymag.com/v1/imgs/e15/f6f/9042577d054341105152ae9e9657ce7491-29-beauty-cabinets-lede-3.rsquare.w400.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ab{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlHH4p8_0WYWtjwLd4yUWssrFafqf47-d-E79b0MpSLtUZRyNB-mtVKShlT_4Zxf2XKzo&usqp=CAU");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ac{
+    background-image: url("https://asset2.cxnmarksandspencer.com/is/image/mands/1229_20240404_BTY_SKINCARE-SAVIOURS_BSLH-10545_1?$editorial_780x780$");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.ad{
+    background-image: url("https://naturespell.co.uk/cdn/shop/files/NS_Skincare_Saviors_Set_Festive.jpg?crop=center&height=2400&v=1738056533&width=2400");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.pHero{
+    margin-top: 145px;
+    font-size: x-small;
+    margin-right: 40px;
+}
+
+
+.Hero2b{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.ba{
+    background-image: url("https://redtape.com/cdn/shop/files/RSO4034_1_40cd841c-11dc-4c78-ab85-bfad034e31fe.jpg?v=1741350219");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bb{
+    background-image: url("https://redtape.com/cdn/shop/files/RSO4254_1_cb3822e0-e5e5-4f9d-93dd-1beb5a4e44c6.jpg?v=1741349988&width=416");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bc{
+    background-image: url("https://ae01.alicdn.com/kf/S775e8daea0a3486eb7333233fd41be2aT.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.bd{
+    background-image: url("https://images.meesho.com/images/products/416267863/pykgz_512.webp");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.Hero2c{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.ca{
+    background-image: url("https://m.media-amazon.com/images/I/81PlWn2jZGL.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cb{
+    background-image: url("https://i.etsystatic.com/18962755/r/il/3d77cf/6068465940/il_570xN.6068465940_e9sm.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cc{
+    background-image: url("https://jcpenney.scene7.com/is/image/jcpenneyimages/pillows-throws-b8ab6646-8402-42eb-a219-ee3d15cd073b?scl=1&qlt=75");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.cd{
+    background-image: url("https://hips.hearstapps.com/hmg-prod/images/amazon-home-decor-67d88e017576c.png?crop=0.495xw:0.984xh;0,0.00955xh&resize=1120:*");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.Hero2d{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.da{
+    width: 250px;
+    height: 100px;
+    box-sizing: border-box;
+}
+.signin{
+    width: 250px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: rgb(255, 191, 0);
+    border: none;
+    margin-top: 40px;
+}
+
+.dc{
+    background-image: url("https://toyworldmag.co.uk/wp-content/uploads/2019/12/Marvel-toys-Hasbro.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 170px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* margin-left: 18px; */
+}
+
+/* 2line */
+.Hero3{
+    background-color: rgba(128, 128, 128, 0.24);
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Hero3a{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.aa1{
+    background-image: url("https://i.etsystatic.com/41032437/r/il/76df45/6057429668/il_fullxfull.6057429668_89t3.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ab1{
+    background-image: url("https://todaysparent.mblycdn.com/tp/resized/2017/11/900x900/retro-toys-80s-1280x960.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ac1{
+    background-image: url("https://image.made-in-china.com/202f0j00yAgiZKwGQmrp/2023-New-Design-Kids-Remote-Control-Toys-Car-Children-Electric-Toy-Car.webp");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.ad1{
+    background-image: url("https://m.media-amazon.com/images/I/81PtUO8l43L.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.Hero3b{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.ba1{
+    background-image: url("https://m.media-amazon.com/images/I/71IgIgBTmFL.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bb1{
+    background-image: url("https://m.media-amazon.com/images/I/71tAwSrkwfL.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bc1{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8p-B2uo7BhAmoGc5hyuO4u1EEc1QN6Pbzmg&s");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.bd1{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRarVkT5lL_8GnvVBNIH-_aIr5_84wZP6BF2g&s");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.Hero3c{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.ca1{
+    background-image: url("https://i.etsystatic.com/42950023/r/il/48c77e/5817853447/il_300x300.5817853447_9gcc.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cb1{
+    background-image: url("https://happyhyggegifts.com/cdn/shop/files/il_fullxfull.5223299543_r60e-min.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cc1{
+    background-image: url("https://i.etsystatic.com/25899339/r/il/860841/5076580754/il_570xN.5076580754_6gaj.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.cd1{
+    background-image: url("https://happyhyggegifts.com/cdn/shop/files/ScreenShot2024-04-24at4.08.49PM-min.png?v=1714001795");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.Hero3d{
+    background-color: white;
+    width: 278px;
+    height: 370px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+}
+
+.da1{
+    background-image: url("https://www.ikea.com/us/en/images/products/klarbaer-plant-pot-with-saucer-indoor-outdoor-brown__1156634_pe887179_s5.jpg?f=s");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.db1{
+    background-image: url("https://www.ikea.com/us/en/images/products/foerenlig-plant-pot-indoor-outdoor-white__0817554_pe774233_s5.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dc1{
+    background-image: url("https://i.ebayimg.com/images/g/owkAAOSwZehf-ZdT/s-l400.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.dd1{
+    background-image: url("https://m.media-amazon.com/images/I/7155lhvlUzL._AC_UF894,1000_QL80_.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.banner1 {
+    padding: 20px;
+    background-color: white;
+  }
+
+  .product-row1 {
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+  .product-row1 img {
+    height: 200px;
+    object-fit: contain;
+  }
+
+      /* something */
+
+      .banner2 {
+        padding: 20px;
+        background-color: white;
+      }
+      .banner h2 {
+        margin-bottom: 20px;
+      }
+      .product-row2 {
+        display: flex;
+        gap: 20px;
+        overflow-x: auto;
+      }
+      .product-row2 img {
+        height: 200px;
+      }
+
+      .Hero3a{
+        background-color: white;
+        width: 278px;
+        height: 370px;
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+        box-sizing: border-box;
+        justify-content: space-evenly;
+        margin-top: 20px;
+    }
+    .Hero3b{
+        background-color: white;
+        width: 278px;
+        height: 370px;
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+        box-sizing: border-box;
+        justify-content: space-evenly;
+        margin-top: 20px;
+    }
+    .Hero3c{
+        background-color: white;
+        width: 278px;
+        height: 370px;
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+        box-sizing: border-box;
+        justify-content: space-evenly;
+        margin-top: 20px;
+    }
+      .Hero3d{
+        background-color: white;
+        width: 278px;
+        height: 370px;
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+        box-sizing: border-box;
+        justify-content: space-evenly;
+        margin-top: 20px;
+    }
+    
+    .da2{
+        background-image: url("https://www.ikea.com/us/en/images/products/klarbaer-plant-pot-with-saucer-indoor-outdoor-brown__1156634_pe887179_s5.jpg?f=s");
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 100px;
+        height: 100px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .db2{
+        background-image: url("https://www.ikea.com/us/en/images/products/foerenlig-plant-pot-indoor-outdoor-white__0817554_pe774233_s5.jpg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 100px;
+        height: 100px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .dc2{
+        background-image: url("https://i.ebayimg.com/images/g/owkAAOSwZehf-ZdT/s-l400.jpg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 100px;
+        height: 100px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    .dd2{
+        background-image: url("https://m.media-amazon.com/images/I/7155lhvlUzL._AC_UF894,1000_QL80_.jpg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 100px;
+        height: 100px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .down{
+     width: 100%;
+     height: 400px;
+     background-color: rgba(128, 128, 128, 0.24);    }
+
+     .last{
+        margin-top: 550px;
+     }
+
+     .border{
+        border: 2px solid transparent;
+     }
+     .border:hover{
+        border: 2px solid white;
+     }
+
+     .border2{
+        border: 2px solid transparent;
+     }
+     .border2:hover{
+        border: 2px solid orange;
+     }
+
+     .border3{
+        border: 2px solid transparent;
+     }
+     .border3:hover{
+        border: 1.5px solid white;
+     }
+
+     .signin1{
+        width: 250px;
+        height: 30px;
+        border-radius: 50px;
+        background-color: rgb(255, 191, 0);
+        border: none;
+        /* margin-top: 40px; */
+    }
+
+    .container {
+        height: 120px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+  
+      .box {
+        text-align: center;
+      }
+  
+      .box h2 {
+        margin-bottom: 10px;
+      }
+  
+  
+      .box p {
+        margin-top: 10px;
+        font-size: 14px;
+      }
+  
+      a {
+        color: #007185;
+        text-decoration: none;
+      }
+
+.blue{
+    width: 100%;
+    height: 40px;
+    color: white;
+    background-color: rgb(49, 49, 70);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blue a{
+    color: white;
+    font-size: x-small;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    background-color: #232f3e;
+    flex-wrap: wrap;
+  }
+  
+  .footer-column {
+    flex: 1 1 200px;
+    margin: 10px;
+  }
+  
+  .footer-column h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: white;
+  }
+  
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-column ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .footer-column ul li:hover {
+    text-decoration: underline;
+  }
+
+  .footer-column li{
+    color: grey;
+    font-size: xx-small;
+  }
+
+  .footer1{
+    background-color: #232f3e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+  }
+
+
+.buttonlast1{
+    background-color:  #232f3e;
+    color: white;
+    border-color: white;
+    height: 30px;
+    width: 100px;
+    border-radius: 3px;
+    margin-left: 50px;
+}
+
+.buttonlast2{
+    background-color:  #232f3e;
+    color: white;
+    border-color: white;
+    height: 30px;
+    width: 100px;
+    border-radius: 3px;
+    margin-left: 10px;
+}
+
+.footerly {
+    color: #ccc;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 13px;
+    background-color: #232f3e;
+  }
+
+.footerly a {
+    color: #cfd3d4;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+
